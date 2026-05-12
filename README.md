@@ -1,4 +1,4 @@
-# Soal Tes Observasi Sertikom BNSP Dipa 026
+# Soal Tes Observasi Sertikom BNSP Dipa 2026
 ## TUK    : JTI Polinema
 ## Skema  : Pemrograman Aplikasi Mobile Berbasis Database
 ## Identitas
